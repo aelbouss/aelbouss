@@ -39,4 +39,4 @@ I am a Software Engineer and systems-focused developer bridging the gap between 
 
 ---
 ### 🧮 Most Used Languages
-[!["Top Langs"](https://github-readme-stats.vercel.app/api/top-langs/?username=aelbouss&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=aelbouss&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
