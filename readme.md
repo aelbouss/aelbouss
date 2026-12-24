@@ -1,42 +1,45 @@
-# Hi there, I'm Elboussaili Anass! 👋
+# Anass Elboussaili
 
-### 🚀 Software Engineering Student @ 1337 (42 Network) | DevOps & Security Enthusiast
+**Final-year Software Engineering student @ 1337 Coding School (42 Network)** — Backend & Systems / DevOps
 
----
+📍 Ben Guerir, Morocco · Open to opportunities in Morocco, remote, and worldwide
 
-## 👨‍💻 About Me
+🎯 **Seeking a 6-month PFE (final-year) internship starting February 2027** in backend development, systems, or DevOps.
 
-I am a Software Engineer and systems-focused developer bridging the gap between structured software development foundations and low-level architecture. I love understanding how things work under the hood—from kernel space to deployment pipelines.
-
----
-
-## 🛠 Tech Stack & Tools
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white)
-![Bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Cisco Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-%231BA0D7.svg?style=for-the-badge&logo=cisco&logoColor=white)
+I build backend services and systems-level software: APIs and real-time features with Nest.js and TypeScript, containerized infrastructure with Docker and Linux, and low-level programs in C/C++ from the 42 curriculum.
 
 ---
 
-## 📂 Highlighted Projects
+## 🛠️ Tech Stack
 
-*   **Webserv** - An HTTP/1.1 web server built from scratch in C++, utilizing non-blocking I/O multiplexing (`select`/`poll`/`epoll`) to handle simultaneous client connections efficiently.
-*   **Cub3D** - A 3D graphics engine written in C using the DDA (Digital Differential Analysis) raycasting algorithm, simulating a first-person perspective rendering engine similar to Wolfenstein 3D.
-*   **Minishell** - A POSIX-compliant shell interpreter handling environment variable expansions, file descriptor redirections (`<`, `>`, `>>`, `<<`), pipelines (`|`), and process synchronization.
-*   **Philosophers** - A multithreading and multiprocessing systems project addressing the classical Dining Philosophers problem, implementing mutexes, semaphores, and data race mitigation techniques.
+![Nest.js](https://img.shields.io/badge/Nest.js-E0234E?style=flat&logo=nestjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+
+- **Backend:** Nest.js, TypeScript, JavaScript, REST APIs, WebSockets, PostgreSQL, Redis, Prisma, SQL
+- **DevOps & Systems:** Docker, Nginx, Linux, GitHub Actions, Bash
+- **Languages:** C, C++, Python, TypeScript, JavaScript, SQL, Bash
+
+---
+
+## 📂 Featured Projects
+
+- **[SyncSpace](https://github.com/aelbouss/SyncSpace)** — Team collaboration platform with a Nest.js / TypeScript backend, REST APIs, and real-time WebSocket communication.
+- **[Inception](https://github.com/aelbouss/Inception)** — Containerized infrastructure with Docker Compose: NGINX, WordPress, and MariaDB running in separate containers.
+- **[Webserv](https://github.com/aelbouss/Webserv)** — HTTP/1.1 web server built from scratch in C++, using non-blocking I/O multiplexing.
+- **[Minishell](https://github.com/aelbouss/minishell_project)** — POSIX-like shell interpreter in C with pipes, redirections, environment variable expansion, built-ins, and signal handling.
+- **[Philosophers](https://github.com/aelbouss/philosophers)** — Multithreading project in C solving the dining philosophers problem with mutexes and careful timing.
+- **Born2beroot** — Hardened Debian server setup: encrypted partitioning, SSH, firewall, and strict user/password policies.
 
 ---
 
-## 📬 Connect with Me
+## 🌍 Languages
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Anass_Elboussaili)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elboussailianass37@gmail.com)
+- Arabic — native
+- French — professional
+- English — intermediate
 
 ---
-### 🧮 Most Used Languages
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=aelbouss&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+
+## 📬 Contact
+
+- 📧 Email: [elboussailianass37@gmail.com](mailto:elboussailianass37@gmail.com)
+- 💼 LinkedIn: [Anass Elboussaili](https://www.linkedin.com/in/anass-elboussaili-4bb649386/)
