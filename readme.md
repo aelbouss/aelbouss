@@ -22,11 +22,11 @@ I build backend services and systems-level software: APIs and real-time features
 
 ## 📂 Featured Projects
 
-- **[SyncSpace](https://github.com/aelbouss/SyncSpace)** — Team collaboration platform with a Nest.js / TypeScript backend, REST APIs, and real-time WebSocket communication.
-- **[Inception](https://github.com/aelbouss/Inception)** — Containerized infrastructure with Docker Compose: NGINX, WordPress, and MariaDB running in separate containers.
-- **[Webserv](https://github.com/aelbouss/Webserv)** — HTTP/1.1 web server built from scratch in C++, using non-blocking I/O multiplexing.
-- **[Minishell](https://github.com/aelbouss/minishell_project)** — POSIX-like shell interpreter in C with pipes, redirections, environment variable expansion, built-ins, and signal handling.
-- **[Philosophers](https://github.com/aelbouss/philosophers)** — Multithreading project in C solving the dining philosophers problem with mutexes and careful timing.
+- **[SyncSpace](https://github.com/aelbouss/SyncSpace)** — Self-hosted watch-together platform (42 final project): shared browser rooms streamed via WebRTC, with a NestJS/TypeScript backend, PostgreSQL, Prisma, Redis, and WebSockets.
+- **[Inception](https://github.com/aelbouss/Inception)** — Containerized infrastructure with Docker Compose: NGINX (TLS), WordPress, MariaDB, and Redis in separate containers built from Debian base images.
+- **[Webserv](https://github.com/aelbouss/Webserv)** — HTTP/1.1 web server built from scratch in C++98, with single-threaded non-blocking I/O (poll), CGI, and nginx-style configuration.
+- **[Minishell](https://github.com/aelbouss/minishell_project)** — POSIX-like shell interpreter in C with pipes, redirections, heredocs, environment variable expansion, built-ins, and signal handling.
+- **[Philosophers](https://github.com/aelbouss/philosophers)** — Multithreading project in C solving the dining philosophers problem with POSIX threads, mutexes, and precise timing.
 - **Born2beroot** — Hardened Debian server setup: encrypted partitioning, SSH, firewall, and strict user/password policies.
 
 ---
